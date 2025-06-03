@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://firebase.google.com/static/downloads/brand-guidelines/SVG/logo-standard.svg" alt="Firebase Logo" width=“100"/>
+  <img src="https://firebase.google.com/static/downloads/brand-guidelines/SVG/logo-standard.svg" alt="Firebase Logo" width=“60"/>
 </p>
 
 # 📚 Firebase SDK
