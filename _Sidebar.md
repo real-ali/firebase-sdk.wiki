@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://firebase.google.com/static/downloads/brand-guidelines/SVG/logo-standard.svg" alt="Firebase Logo" width=“100"/>
+</p>
+
 # 📚 Firebase SDK
 
 ## 🚀 Getting Started
